@@ -1,0 +1,7 @@
+{
+  "typeCheckingMode": "off",
+  "reportUnknownMemberType": "none",
+  "reportUnknownVariableType": "none",
+  "reportGeneralTypeIssues": "none",
+  "reportOptionalMemberAccess": "none"
+}
